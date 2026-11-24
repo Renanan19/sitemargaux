@@ -98,6 +98,11 @@ export const projects = [
     },
     "photos": [
       [
+        "x-bm1",
+        "The bedroom seen through the door, with a dark red curtain",
+        "La chambre vue depuis la porte, avec un rideau rouge sombre"
+      ],
+      [
         "x-bm7",
         "Living room with a curved sofa, a red coffee table and a pendant light",
         "Salon avec canapé arrondi, table basse rouge et suspension"
@@ -121,11 +126,6 @@ export const projects = [
         "x-bm2",
         "Bedroom with geometric wallpaper, walnut cabinets above the bed and orange wall lights",
         "Chambre au papier peint géométrique, placards en noyer au-dessus du lit et appliques orange"
-      ],
-      [
-        "x-bm1",
-        "The bedroom seen through the door, with a dark red curtain",
-        "La chambre vue depuis la porte, avec un rideau rouge sombre"
       ],
       [
         "x-bm4",
