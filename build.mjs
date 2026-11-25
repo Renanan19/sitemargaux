@@ -195,7 +195,10 @@ ${og ? `<meta property="og:image" content="${og}">\n<meta property="og:image:wid
 <link rel="preload" href="${c.rel}fonts/dm-serif-display-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${c.rel}fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${c.rel}styles.css?v=${cssVersion}">
+<link rel="icon" href="${c.rel}favicon-48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="${c.rel}favicon-192.png" type="image/png" sizes="192x192">
 <link rel="icon" href="${c.rel}favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="${c.rel}apple-touch-icon.png">
 <script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@graph": graph })}</script>${page.zoom ? `\n<script src="${c.rel}zoom.js?v=${jsVersion}" defer></script>` : ""}
 </head>
 <body>
@@ -251,7 +254,8 @@ const logoSvg = readFileSync(join(root, "src", "logo.svg"), "utf8");
 const wordmark = logoSvg.replace(/<use [^>]*xlink:href="#font_2_[^>]*\/>\s*/g, "");
 if (wordmark === logoSvg) throw new Error("logo.svg: tagline glyphs not found");
 writeFileSync(join(out, "logo.svg"), wordmark);
-writeFileSync(join(out, "favicon.svg"), readFileSync(join(root, "src", "monogram.svg"), "utf8").replaceAll("currentColor", "#92916B"));
+// Square icons (Google only shows a square one in results). Regenerate with tools/make-icons.py.
+for (const f of readdirSync(join(root, "src", "icons"))) copyFileSync(join(root, "src", "icons", f), join(out, f));
 if (photoFiles.length) {
   mkdirSync(join(out, "photos"), { recursive: true });
   for (const f of photoFiles) copyFileSync(join(photoDir, f), join(out, "photos", f));
