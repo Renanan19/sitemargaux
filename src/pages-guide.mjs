@@ -96,6 +96,7 @@ const rental = {
 
 const guide = {
   path: "guide/buying-renovating-paris-apartment/",
+  updated: "2026-12-07",
   crumb: "Buyer's guide",
   title: "Buyer's guide: buying and renovating in Paris | Stouls Studio",
   description: "The purchase steps, the costs on top of the price, building approvals, energy ratings, rental rules and taxes to ask your adviser about, each with its official source.",
@@ -118,7 +119,7 @@ const guide = {
     <div>
       <p>Americans and Canadians can buy property in France. There is no nationality restriction on residential purchases, and you do not need to live in France. Owning an apartment does not give you a right to stay beyond the usual 90 days in any 180.</p>
       <p>Americans were the leading nationality among foreign non-resident buyers in Paris in 2025: 220 purchases, 26% of that group. The median purchase by an American non-resident buyer in Paris was €864,000 for 65 m² (700 sq ft). Foreign non-residents made 3.7% of all Paris purchases (<a href="${SRC.notaires}">Notaires du Grand Paris, June 25, 2026</a>).</p>
-      <p>The notaires' June 2026 press release gives no separate figure for Canadian buyers.</p>
+      <p>The notaires' June 2026 press release gives no separate figure for Canadian buyers. <a href="${c.link("canadian-buyers-paris/")}">Buying and renovating in Paris from Canada</a>.</p>
     </div>
   </div>
 </section>

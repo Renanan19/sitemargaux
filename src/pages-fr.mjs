@@ -21,6 +21,7 @@ const home = {
   lang: "fr",
   path: HOME,
   alt: "",
+  updated: "2026-12-07",
   title: "Architecte d'intérieur et designer à Paris | Stouls Studio",
   description: "Margaux Stouls, architecte d'intérieur et designer à Paris, cherche votre appartement, conçoit le projet, suit le chantier et l'aménage. Résidence principale, pied-à-terre ou locatif.",
   faq: [
@@ -84,7 +85,7 @@ const home = {
     <h2>Pourquoi une architecte d'intérieur</h2>
     <div class="prose">
       <p>Un chasseur d'appartement est rémunéré à l'achat. Sa mission s'arrête chez le notaire, là où commence la partie difficile d'un appartement parisien : une électricité ancienne, une cuisine dans la mauvaise pièce, une copropriété qui vote ce que vous pouvez modifier.</p>
-      <p>Je regarde un appartement comme un futur chantier avant que vous en soyez propriétaire. Dès la visite, je vous donne mon avis : le mur que vous voulez abattre porte-t-il le plancher du dessus, où une seconde salle de bain pourrait s'évacuer, et combien coûterait l'ensemble, à peu près. Vous faites votre offre en connaissant le coût total, achat et travaux.</p>
+      <p>Je regarde un appartement comme un futur chantier avant que vous en soyez propriétaire. Dès la visite, je vous donne mon avis : le mur que vous voulez abattre porte-t-il le plancher du dessus, où une seconde salle de bain pourrait s'évacuer, et combien coûterait l'ensemble, à peu près. Vous faites votre offre en connaissant le coût total, achat et travaux. Voir <a href="${c.link("fr/recherche-appartement-paris/")}">la recherche d'appartement à Paris</a> et les <a href="${c.link("fr/prix-renovation-appartement-paris/")}">fourchettes de prix d'une rénovation au m²</a>.</p>
     </div>
   </div>
 </section>
@@ -116,6 +117,7 @@ const prestations = {
   lang: "fr",
   path: "fr/prestations/",
   alt: "services/",
+  updated: "2026-12-07",
   crumb: "Prestations",
   service: "Recherche d'appartement, architecture d'intérieur et rénovation complète à Paris",
   title: "Prestations : de la recherche aux clés | Stouls Studio",
@@ -217,7 +219,7 @@ const prestations = {
     <h2>Clients à Paris et à l'étranger</h2>
     <div>
       <p>Une partie des clients du studio vit à l'étranger et suit son projet à distance, en français ou en anglais. D'autres vivent à Paris et viennent à chaque réunion de chantier. La méthode est la même, le travail aussi : <a href="${c.link("fr/portfolio/")}">voir le portfolio</a>.</p>
-      <p>Le détail de chaque étape : <a href="${c.link("fr/recherche-appartement-paris/")}">la recherche d'appartement</a> et <a href="${c.link("fr/renovation-appartement-paris/")}">la rénovation</a>.</p>
+      <p>Le détail de chaque étape : <a href="${c.link("fr/recherche-appartement-paris/")}">la recherche d'appartement</a>, <a href="${c.link("fr/renovation-appartement-paris/")}">la rénovation</a> et le <a href="${c.link("fr/prix-renovation-appartement-paris/")}">prix d'une rénovation au m² à Paris</a>.</p>
     </div>
   </div>
 </section>
@@ -234,6 +236,7 @@ const recherche = {
   lang: "fr",
   path: "fr/recherche-appartement-paris/",
   alt: "apartment-search-paris/",
+  updated: "2026-12-07",
   crumb: "Recherche d'appartement",
   service: "Recherche d'appartement à Paris",
   title: "Recherche d'appartement à Paris | Stouls Studio",
@@ -286,7 +289,7 @@ const recherche = {
   <div class="band-grid prose">
     <h2>Après la recherche</h2>
     <div>
-      <p>La recherche est la première étape d'une prestation complète, jusqu'à la remise d'un appartement terminé et meublé : conception, dossier technique, devis définitif, suivi du chantier, aménagement. <a href="${c.link("fr/prestations/")}#de-la-recherche-aux-cles">Toutes les étapes, de la recherche à la remise des clés</a>.</p>
+      <p>La recherche est la première étape d'une prestation complète, jusqu'à la remise d'un appartement terminé et meublé : conception, dossier technique, devis définitif, suivi du chantier, aménagement. <a href="${c.link("fr/prestations/")}#de-la-recherche-aux-cles">Toutes les étapes, de la recherche à la remise des clés</a>, ou consulter les <a href="${c.link("fr/prix-renovation-appartement-paris/")}">ordres de grandeur de prix d'une rénovation au m²</a>.</p>
     </div>
   </div>
 </section>
@@ -303,6 +306,7 @@ const renovation = {
   lang: "fr",
   path: "fr/renovation-appartement-paris/",
   alt: "paris-apartment-renovation/",
+  updated: "2026-12-07",
   crumb: "Rénovation",
   service: "Rénovation complète d'appartement à Paris",
   title: "Rénovation d'appartement à Paris, de A à Z | Stouls Studio",
@@ -381,7 +385,7 @@ const renovation = {
     <div>
       <p>L'essentiel de Paris a été construit avant 1914. Les planchers sont en solives de bois ou de fer, les murs entre les pièces font souvent partie de la structure, et les évacuations passent là où on les a posées il y a un siècle.</p>
       <p>Cela décide de l'endroit où peut aller une salle de bain, des murs que l'on peut ouvrir, et de la capacité d'un plancher à porter un plan de travail en pierre. C'est aussi pourquoi deux appartements de même surface peuvent coûter des montants très différents à rénover.</p>
-      <p>Je conçois avec ces contraintes en tête dès la première visite. Les devis restent réalistes, et les surprises de milieu de chantier sont moins nombreuses.</p>
+      <p>Je conçois avec ces contraintes en tête dès la première visite. Les devis restent réalistes, et les surprises de milieu de chantier sont moins nombreuses. <a href="${c.link("fr/prix-renovation-appartement-paris/")}">Voir les fourchettes de prix d'une rénovation au m² à Paris</a>.</p>
     </div>
   </div>
 </section>
@@ -544,4 +548,89 @@ const mentions = {
   },
 };
 
-export const frPages = [home, prestations, recherche, renovation, apropos, mentions];
+const prixRenovation = {
+  lang: "fr",
+  path: "fr/prix-renovation-appartement-paris/",
+  alt: "paris-apartment-renovation-cost/",
+  updated: "2026-12-07",
+  crumb: "Prix d'une rénovation",
+  title: "Prix d'une rénovation à Paris au m² | Stouls Studio",
+  description: "Fourchettes de prix au m² pour rénover un appartement à Paris, du rafraîchissement à la rénovation complète, facteurs qui font varier le devis et frais annexes.",
+  faq: [
+    ["Combien coûte la rénovation d'un appartement à Paris ?", "Les acteurs parisiens publient des fourchettes d'environ 500 € à 900 € par m² pour un rafraîchissement, 1 200 € à 2 000 € par m² pour une rénovation complète et 2 000 € à 3 500 € par m² pour une rénovation haut de gamme. L'état de l'électricité, de la plomberie et de la structure pèse plus lourd que la surface."],
+    ["Qu'est-ce qui n'est pas compris dans le devis de l'entreprise ?", "Les honoraires d'architecture d'intérieur et de suivi de chantier, le mobilier, parfois l'électroménager, les frais de syndic ou d'étude structurelle, et une marge pour les imprévus découverts à l'ouverture des murs."],
+    ["Quand connaît-on le budget exact des travaux ?", "Une fois le dossier technique terminé et validé. Le devis définitif des entreprises est établi sur la base de ces plans détaillés : il chiffre le projet approuvé, sans estimation approximative."],
+    ["Combien de temps dure une rénovation à Paris ?", "Tout dépend de l'ampleur du chantier et des autorisations de copropriété. Des travaux qui exigent un vote en assemblée générale ne peuvent démarrer qu'après l'accord des copropriétaires."],
+  ],
+  body: (c) => `
+<section class="page-head">
+  <p class="crumbs"><a href="${c.link(HOME)}">Stouls Studio</a> / Prix d'une rénovation</p>
+  <h1>Combien coûte la rénovation d'un appartement à Paris ?</h1>
+  <p class="lede">Les professionnels parisiens publient des fourchettes allant d'environ 500 € par m² pour un rafraîchissement à 3 500 € par m² pour une rénovation haut de gamme. L'état des réseaux et de la structure fait davantage varier le montant que la surface.</p>
+</section>
+
+<section class="band">
+  <div class="band-grid prose">
+    <h2>Les fourchettes publiées à Paris</h2>
+    <div>
+      <table>
+        <thead><tr><th>Ampleur des travaux</th><th>Prix indicatif au m²</th></tr></thead>
+        <tbody>
+          <tr><td>Rafraîchissement (peinture, sols)</td><td>500 € à 900 €</td></tr>
+          <tr><td>Rénovation complète</td><td>1 200 € à 2 000 €</td></tr>
+          <tr><td>Rénovation haut de gamme</td><td>2 000 € à 3 500 €</td></tr>
+          <tr><td>Avec équipe de conception</td><td>3 000 € à 4 000 €</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Sources : trois premières lignes, <a href="https://homeselect.paris/en/blog/renovation-appartement-parisien-budget-etapes/">Home Select, 2026</a>. Dernière ligne, <a href="https://parisbuyer.la-boite-immo.com/renovation">Paris Buyer</a>.</p>
+      <p class="note">Ces chiffres sont des ordres de grandeur publiés par d'autres acteurs parisiens, cités comme repères. Ils ne constituent pas un devis de Stouls Studio : j'estime chaque appartement sur place.</p>
+      <p>Pour un appartement de 65 m², une rénovation complète entre 1 200 € et 2 000 € par m² représente 78 000 € à 130 000 € de travaux avant honoraires de conception et mobilier.</p>
+    </div>
+  </div>
+</section>
+
+<figure class="bleed">${c.img("main-10", "Cuisine construite autour des poteaux en bois d'origine, appartement parisien de Stouls Studio")}</figure>
+
+<section class="band paper">
+  <div class="band-grid prose">
+    <h2>Pourquoi deux appartements de même surface coûtent des prix différents</h2>
+    <div>
+      <ul>
+        <li><strong>L'électricité.</strong> Une installation ancienne doit être refaite intégralement, ce qui suppose d'ouvrir cloisons et plafonds.</li>
+        <li><strong>La plomberie.</strong> Déplacer une cuisine ou créer une salle de bain dépend du passage des colonnes d'évacuation de l'immeuble.</li>
+        <li><strong>La structure.</strong> Ouvrir un mur porteur demande un bureau d'études structure, des renforts métalliques et un vote en assemblée générale de copropriété.</li>
+        <li><strong>Les sols.</strong> Un parquet ancien peut être restauré, ou cacher un plancher à reprendre.</li>
+        <li><strong>Les fenêtres.</strong> Les remplacer améliore le DPE mais nécessite l'accord de la copropriété et, souvent, une déclaration en mairie.</li>
+        <li><strong>L'accès.</strong> Un 6e étage sans ascenseur renchérit la main-d'œuvre pour évacuer les gravats et monter les matériaux.</li>
+        <li><strong>Les finitions.</strong> Menuiseries sur mesure, pierre naturelle et robinetterie peuvent doubler un budget à elles seules.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="band-grid prose">
+    <h2>Ce qui s'ajoute au devis des entreprises</h2>
+    <div>
+      <ul>
+        <li>Les honoraires d'architecture d'intérieur, de dossier technique et de suivi de chantier.</li>
+        <li>Le mobilier, les luminaires, les rideaux et le linge.</li>
+        <li>L'étude d'un bureau d'études structure quand un mur porteur ou un plancher est touché.</li>
+        <li>Les frais de syndic liés à une demande d'autorisation de travaux.</li>
+        <li>Une provision pour imprévus : dans l'ancien, on découvre toujours quelque chose derrière une cloison.</li>
+      </ul>
+      <p>Le chiffre utile est le coût global : achat, frais de notaire, travaux, honoraires et ameublement. Je donne une première estimation des travaux dès la visite, avant votre offre. Voir <a href="${c.link("fr/recherche-appartement-paris/")}">la recherche d'appartement</a> et <a href="${c.link("fr/renovation-appartement-paris/")}">le déroulement d'une rénovation</a>.</p>
+      ${c.buttons()}
+    </div>
+  </div>
+</section>
+
+<section class="band paper">
+  <div class="band-grid">
+    <h2>Questions fréquentes</h2>
+    ${faqBlock(prixRenovation.faq)}
+  </div>
+</section>`,
+};
+
+export const frPages = [home, prestations, recherche, renovation, prixRenovation, apropos, mentions];

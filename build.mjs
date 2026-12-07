@@ -66,7 +66,9 @@ const UI = {
       ["fr/renovation-appartement-paris/", "Rénovation"],
       ["fr/a-propos/", "À propos"],
     ],
-    footExtra: [],
+    footExtra: [
+      ["fr/prix-renovation-appartement-paris/", "Prix d'une rénovation au m²"],
+    ],
     switchTo: "en", switchLabel: "English", switchHome: "",
     skip: "Aller au contenu", navLabel: "Navigation principale", logoLabel: "architecture d'intérieur, accueil",
     waText: "Bonjour Margaux, j'ai un projet d'appartement.",

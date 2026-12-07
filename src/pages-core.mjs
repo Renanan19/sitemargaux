@@ -47,6 +47,7 @@ export const recent = (c, lang) => RECENT.map(([key, slug, en, fr]) => {
 const home = {
   path: "",
   alt: "fr/",
+  updated: "2026-12-07",
   title: "Buy and renovate an apartment in Paris | Stouls Studio",
   description: "Margaux Stouls, interior architect and designer in Paris, finds your apartment, designs it, supervises the renovation and furnishes it while you stay in the US or Canada.",
   faq: [
@@ -112,7 +113,7 @@ const home = {
     <h2>Why a designer and not an agent</h2>
     <div class="prose">
       <p>A buyer's agent is paid when you buy. Their work ends at the notaire's office, which is where the hard part of a Paris apartment begins: old wiring, a kitchen in the wrong room, a building that votes on what you may change.</p>
-      <p>I look at an apartment as a future job site before you own it. On the visit I give you my opinion on whether the wall you want gone is holding up the floor above, where a second bathroom could drain, and roughly what the whole project will cost. You make your offer with the full price in mind, purchase plus renovation.</p>
+      <p>I look at an apartment as a future job site before you own it. On the visit I give you my opinion on whether the wall you want gone is holding up the floor above, where a second bathroom could drain, and roughly what the whole project will cost. You make your offer with the full price in mind, purchase plus renovation. See <a href="${c.link("apartment-search-paris/")}">how the apartment search works</a> and <a href="${c.link("paris-apartment-renovation-cost/")}">Paris renovation costs per m²</a>.</p>
       <p>Americans were the largest group of foreign non-resident buyers in Paris in 2025, with 220 purchases. Their median purchase was €864,000 for 65 m² (700 sq ft), according to the <a href="https://www.labase-lextenso.fr/documents/standard/ngp-communique-25-06-2026-6a3d39e0c38e0776349253.pdf">Notaires du Grand Paris</a>.</p>
     </div>
   </div>
@@ -144,6 +145,7 @@ const home = {
 const services = {
   path: "services/",
   alt: "fr/prestations/",
+  updated: "2026-12-07",
   crumb: "Services",
   service: "Apartment search, interior design and full renovation in Paris",
   title: "Services: from apartment search to handover | Stouls Studio",
@@ -245,7 +247,7 @@ const services = {
     <h2>Clients in Paris and abroad</h2>
     <div>
       <p>Many of the studio's clients live abroad and follow their project from a distance, in English or in French. Others live in Paris and come to every meeting at the apartment. The method is the same, and so is the work: <a href="${c.link("portfolio/")}">see the portfolio</a>.</p>
-      <p>More on each stage: <a href="${c.link("apartment-search-paris/")}">the apartment search</a> and <a href="${c.link("paris-apartment-renovation/")}">the renovation</a>.</p>
+      <p>More on each stage: <a href="${c.link("apartment-search-paris/")}">the apartment search</a>, <a href="${c.link("paris-apartment-renovation/")}">the renovation</a> and <a href="${c.link("paris-apartment-renovation-cost/")}">renovation costs per m² in Paris</a>.</p>
     </div>
   </div>
 </section>
@@ -261,6 +263,7 @@ const services = {
 const sourcing = {
   path: "apartment-search-paris/",
   alt: "fr/recherche-appartement-paris/",
+  updated: "2026-12-07",
   crumb: "Apartment search",
   service: "Apartment search in Paris",
   title: "Buying an apartment in Paris from abroad | Stouls Studio",
@@ -273,7 +276,7 @@ const sourcing = {
   body: (c) => `
 <section class="page-head">
   <p class="crumbs"><a href="${c.link("")}">Stouls Studio</a> / Apartment search</p>
-  <h1>The right apartment, seen with an interior architect's eye</h1>
+  <h1>Paris apartment search, with an interior architect's eye</h1>
   <p class="lede">I look for the apartments, visit them and send you a video of each one. My eye as an interior architect does the rest: seeing what a place could become, imagining the transformation, estimating the renovation. You can make an offer knowing what you are getting into.</p>
 </section>
 
@@ -313,7 +316,7 @@ const sourcing = {
   <div class="band-grid prose">
     <h2>After the search</h2>
     <div>
-      <p>The search is the first step of a complete service that runs to the handover of a finished, furnished apartment: design, technical drawings, final quote, site supervision, furnishing. <a href="${c.link("services/")}#search-to-keys">See every step, from the search to the keys</a>.</p>
+      <p>The search is the first step of a complete service that runs to the handover of a finished, furnished apartment: design, technical drawings, final quote, site supervision, furnishing. <a href="${c.link("services/")}#search-to-keys">See every step, from the search to the keys</a>, or check <a href="${c.link("paris-apartment-renovation-cost/")}">typical Paris renovation costs per m²</a>.</p>
     </div>
   </div>
 </section>
@@ -332,6 +335,7 @@ export const PLANS = ["x-plan4", "x-plan2", "x-plan3", "x-plan5", "x-plan1"];
 const renovation = {
   path: "paris-apartment-renovation/",
   alt: "fr/renovation-appartement-paris/",
+  updated: "2026-12-07",
   crumb: "Renovation",
   service: "Full apartment renovation in Paris",
   title: "Paris apartment renovation, managed for you | Stouls Studio",
@@ -410,7 +414,7 @@ const renovation = {
     <div>
       <p>Most of Paris was built before 1914. The floors are wood or iron joists, the walls between rooms are often part of the structure, and the waste pipes run where they were put a century ago.</p>
       <p>That decides where a bathroom can go, which walls can open, and whether the floor can take a stone countertop. It is also why two apartments of the same size can cost such different amounts to renovate.</p>
-      <p>I design with those limits in mind from the first visit. It keeps the quotes realistic and reduces the surprises in the middle of the work.</p>
+      <p>I design with those limits in mind from the first visit. It keeps the quotes realistic and reduces the surprises in the middle of the work. <a href="${c.link("paris-apartment-renovation-cost/")}">See published Paris renovation costs per m²</a>.</p>
     </div>
   </div>
 </section>
@@ -485,6 +489,7 @@ const pied = {
 const about = {
   path: "about/",
   alt: "fr/a-propos/",
+  updated: "2026-12-07",
   crumb: "About",
   title: "English-speaking interior architect in Paris | Stouls Studio",
   description: "Margaux Stouls, interior architect and designer, founded Stouls Studio in Paris in 2019. More than 60 projects, from design to site supervision, in Paris and beyond.",
@@ -542,7 +547,7 @@ const about = {
         <li>Rental management. I hand the finished apartment to the manager you choose.</li>
         <li>Hold your money. The notaire holds the purchase funds, and you pay contractors directly.</li>
       </ul>
-      <p>Common questions about the purchase itself are answered in the <a href="${c.link("guide/buying-renovating-paris-apartment/")}">buyer's guide</a>, and the French vocabulary in the <a href="${c.link("glossary/")}">glossary</a>.</p>
+      <p>Common questions about the purchase itself are answered in the <a href="${c.link("guide/buying-renovating-paris-apartment/")}">buyer's guide</a> (with a dedicated page for <a href="${c.link("canadian-buyers-paris/")}">Canadian buyers</a>), and the French vocabulary in the <a href="${c.link("glossary/")}">glossary</a>.</p>
     </div>
   </div>
 </section>`,

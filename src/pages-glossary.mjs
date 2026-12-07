@@ -25,6 +25,8 @@ const head = (c, crumbPath, crumbLabel, h1, lede) => `
 const pied = {
   path: "glossary/pied-a-terre/",
   crumb: "Pied-à-terre",
+  parent: ["glossary/", "Glossary"],
+  updated: "2026-12-07",
   term: ["Pied-à-terre", "A small second home in a city, kept for regular short stays and not used as a primary residence."],
   title: "What is a pied-à-terre? Meaning and pronunciation | Stouls Studio",
   description: "A pied-à-terre is a small second home in a city, kept for short stays. Meaning, pronunciation, plural, and what owning one in Paris involves.",
@@ -78,7 +80,8 @@ const pied = {
           <tr><td>Can I rent it for months?</td><td>Yes, on a furnished lease such as a bail mobilité of 1 to 10 months. <a href="${SRC.mobilite}">Service-Public</a></td></tr>
         </tbody>
       </table>
-      <p>Most apartments that suit the purpose need work before they suit the owner. <a href="${c.link("paris-pied-a-terre/")}">How Stouls Studio finds, renovates and furnishes a pied-à-terre in Paris</a>.</p>
+      <p>Most apartments that suit the purpose need work before they suit the owner. <a href="${c.link("paris-pied-a-terre/")}">How Stouls Studio finds, renovates and furnishes a pied-à-terre in Paris</a>, and <a href="${c.link("paris-apartment-renovation-cost/")}">what a Paris renovation costs per m²</a>.</p>
+      ${c.buttons()}
     </div>
   </div>
 </section>
@@ -94,9 +97,11 @@ const pied = {
 const bonne = {
   path: "glossary/chambre-de-bonne/",
   crumb: "Chambre de bonne",
+  parent: ["glossary/", "Glossary"],
+  updated: "2026-12-07",
   term: ["Chambre de bonne", "A former servant's room under the roof of a Paris apartment building, usually 6 to 12 m² (65 to 130 sq ft), reached by a service staircase."],
-  title: "What is a chambre de bonne? | Stouls Studio",
-  description: "A chambre de bonne is a former servant's room under the roof of a Paris building, usually 6 to 12 m² (65 to 130 sq ft). The legal minimum size to rent one, and what can be done with it.",
+  title: "What is a chambre de bonne? Size & renovation | Stouls Studio",
+  description: "A chambre de bonne is a former servant's room under a Paris roof, usually 6 to 12 m² (65 to 130 sq ft). Legal 9 m² minimum to rent, joining rooms and renovation.",
   faq: [
     ["What is a chambre de bonne?", "It is a former servant's room on the top floor of a Paris apartment building. It usually measures 6 to 12 m² (65 to 130 sq ft) and has its own service staircase."],
     ["Can you live in a chambre de bonne?", "You can own and use one of any size. To rent it out as a home it must have at least 9 m² (97 sq ft) of floor area with a ceiling height of 2.20 m (7 ft 3 in), or a volume of 20 m³ (706 cu ft)."],
@@ -142,7 +147,9 @@ const bonne = {
         <li>Two or three joined into a studio, with a real bathroom and kitchenette.</li>
         <li>Storage that frees a room in the main apartment.</li>
       </ul>
-      <p>The limits are almost always the drainage and the building's rules. Before buying an apartment for its maid's room, have someone check where waste water can go and what the copropriété (the building's co-ownership) has allowed before. I give you my opinion on both at the visit. <a href="${c.link("apartment-search-paris/")}">How I assess an apartment before you make an offer</a>.</p>
+      <p>The limits are almost always the drainage and the building's rules. Before buying an apartment for its maid's room, have someone check where waste water can go and what the copropriété (the building's co-ownership) has allowed before. I give you my opinion on both at the visit. <a href="${c.link("apartment-search-paris/")}">How I assess an apartment before you make an offer</a>, or see <a href="${c.link("paris-apartment-renovation-cost/")}">Paris renovation costs per m²</a>.</p>
+      <p>For small-space layouts I have built in Paris, see the <a href="${c.link("portfolio/studio-saint-michel/")}">Saint-Michel Studio (24 m²)</a> and the <a href="${c.link("portfolio/studio-odeon/")}">Odéon Studio (26 m²)</a>.</p>
+      ${c.buttons()}
     </div>
   </div>
 </section>
@@ -158,6 +165,8 @@ const bonne = {
 const haussmann = {
   path: "glossary/haussmann-apartment/",
   crumb: "Haussmann apartment",
+  parent: ["glossary/", "Glossary"],
+  updated: "2026-12-07",
   term: ["Haussmann apartment", "An apartment in one of the stone buildings put up during and after the rebuilding of Paris led by Georges-Eugène Haussmann from 1853 to 1870."],
   title: "What is a Haussmann apartment? | Stouls Studio",
   description: "A Haussmann (Haussmannian) apartment is in one of the cut-stone buildings from the rebuilding of Paris, 1853 to 1870. How to recognize one, its layout, and what a renovation changes.",
@@ -219,7 +228,8 @@ const haussmann = {
         <li>Wiring and plumbing are replaced throughout.</li>
         <li>Moldings, parquet and fireplaces are kept and repaired.</li>
       </ul>
-      <p>What decides the plan is where the building's waste pipes run and which walls carry load. <a href="${c.link("paris-apartment-renovation/")}">How Stouls Studio designs and supervises a renovation in Paris</a>.</p>
+      <p>What decides the plan is where the building's waste pipes run and which walls carry load. <a href="${c.link("paris-apartment-renovation/")}">How Stouls Studio designs and supervises a renovation in Paris</a>, and <a href="${c.link("paris-apartment-renovation-cost/")}">typical renovation costs per m²</a>.</p>
+      ${c.buttons()}
     </div>
   </div>
 </section>
@@ -235,9 +245,11 @@ const haussmann = {
 const copro = {
   path: "glossary/copropriete-syndic/",
   crumb: "Copropriété and syndic",
+  parent: ["glossary/", "Glossary"],
+  updated: "2026-12-07",
   term: ["Copropriété", "The French form of condominium ownership: each owner holds a private unit and a share of the common areas."],
-  title: "Copropriété and syndic explained | Stouls Studio",
-  description: "A copropriété is a building owned in shares by its apartment owners. The syndic is the managing agent they appoint. What each does, what you pay, and what they decide about your renovation.",
+  title: "Copropriété and syndic in Paris: rules & work | Stouls Studio",
+  description: "Copropriété is French condo ownership; the syndic is the managing agent. Syndic vs syndicat, quarterly charges, AG minutes and what needs a vote to renovate in Paris.",
   faq: [
     ["What is a copropriété?", "A copropriété is a building divided into privately owned units, where each owner also holds a share of the common areas such as the roof, stairs and façade. It is the French equivalent of a condominium."],
     ["What is a syndic?", "The syndic is the managing agent appointed by the owners to run the building: it collects the building's charges, pays the bills, keeps the accounts, organizes repairs and calls the annual general meeting."],
@@ -256,7 +268,8 @@ const copro = {
         <thead><tr><th>French term</th><th>What it is</th></tr></thead>
         <tbody>
           <tr><td>Règlement de copropriété</td><td>The building's rule book: what is private, what is shared, what uses are allowed.</td></tr>
-          <tr><td>Syndic</td><td>The managing agent, usually a professional firm, appointed by vote.</td></tr>
+          <tr><td>Syndicat des copropriétaires</td><td>The owners' association itself, made up of every owner in the building. It votes on budgets and work; the syndic executes its decisions.</td></tr>
+          <tr><td>Syndic</td><td>The managing agent (usually a professional firm) appointed by vote of the syndicat to run the building.</td></tr>
           <tr><td>Conseil syndical</td><td>A few owners elected to oversee the syndic.</td></tr>
           <tr><td>Assemblée générale</td><td>The owners' meeting, at least once a year, where everything is voted on.</td></tr>
           <tr><td>Charges</td><td>Running costs, billed quarterly according to your share.</td></tr>
@@ -279,7 +292,7 @@ const copro = {
         <li>The annual charges for the unit.</li>
         <li>The rule book, for limits on use, such as short-term rentals or a professional practice.</li>
       </ul>
-      <p>The seller's agent or notaire supplies these. They are in French, and they are where a cheap apartment turns out to be an expensive one.</p>
+      <p>The seller's agent or notaire supplies these. They are in French, and they are where a cheap apartment turns out to be an expensive one. I review them with you before you commit during an <a href="${c.link("apartment-search-paris/")}">apartment search in Paris</a>.</p>
     </div>
   </div>
 </section>
@@ -289,7 +302,8 @@ const copro = {
     <h2>What does the copropriété decide about a renovation?</h2>
     <div>
       <p>Inside your own walls, with nothing shared touched, you need no vote. As soon as the work affects load-bearing walls, floors, shared pipes, the façade or the windows, the owners must approve it at a general meeting (<a href="${SRC.copro}">Service-Public</a>).</p>
-      <p>Since meetings are often held once a year, the date of the next one can set the start of your renovation. I check the rule book and the calendar before the design is final. <a href="${c.link("paris-apartment-renovation/")}">How I handle building approvals</a>.</p>
+      <p>Since meetings are often held once a year, the date of the next one can set the start of your renovation. I check the rule book and the calendar before the design is final. <a href="${c.link("paris-apartment-renovation/")}">How I handle building approvals</a>, and <a href="${c.link("paris-apartment-renovation-cost/")}">what a Paris renovation costs per m²</a>.</p>
+      ${c.buttons()}
     </div>
   </div>
 </section>
@@ -349,6 +363,8 @@ const hub = {
 
 const cost = {
   path: "paris-apartment-renovation-cost/",
+  alt: "fr/prix-renovation-appartement-paris/",
+  updated: "2026-12-07",
   crumb: "Renovation cost",
   title: "Paris apartment renovation cost per m² | Stouls Studio",
   description: "What Paris firms publish for renovation cost per m², from a refresh to a full premium renovation, why two apartments of the same size differ, and the costs on top of the contractor's quote.",
@@ -411,6 +427,7 @@ const cost = {
         <li>A contingency. In an old building, something is always found behind a wall.</li>
       </ul>
       <p>The useful number is the whole project: purchase, notaire fees, renovation, fees and furniture. I give a first estimate of the renovation at the visit, before you make an offer. <a href="${c.link("apartment-search-paris/")}">How the pre-offer assessment works</a>.</p>
+      ${c.buttons()}
     </div>
   </div>
 </section>
