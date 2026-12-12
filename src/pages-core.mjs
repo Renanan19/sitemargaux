@@ -47,6 +47,7 @@ export const recent = (c, lang) => RECENT.map(([key, slug, en, fr]) => {
 const home = {
   path: "",
   alt: "fr/",
+  og: "x-b25-2",
   updated: "2026-12-12",
   title: "Buy and renovate an apartment in Paris | Stouls Studio",
   description: "Turnkey Paris apartment search, interior architecture and full-service renovation by Margaux Stouls, for US and Canadian buyers managing their project remotely.",
@@ -145,6 +146,7 @@ const home = {
 const services = {
   path: "services/",
   alt: "fr/prestations/",
+  og: "x-sau25",
   updated: "2026-12-12",
   crumb: "Services",
   service: "Turnkey apartment search, interior architecture and full-service renovation in Paris",
@@ -263,6 +265,7 @@ const services = {
 const sourcing = {
   path: "apartment-search-paris/",
   alt: "fr/recherche-appartement-paris/",
+  og: "x-bag8",
   updated: "2026-12-07",
   crumb: "Apartment search",
   service: "Apartment search in Paris",
@@ -335,6 +338,7 @@ export const PLANS = ["x-plan4", "x-plan2", "x-plan3", "x-plan5", "x-plan1"];
 const renovation = {
   path: "paris-apartment-renovation/",
   alt: "fr/renovation-appartement-paris/",
+  og: "x-bm7",
   updated: "2026-12-12",
   crumb: "Renovation",
   service: "Full-service turnkey apartment renovation in Paris",
@@ -429,6 +433,7 @@ const renovation = {
 
 const pied = {
   path: "paris-pied-a-terre/",
+  og: "x-b25-2",
   updated: "2026-12-12",
   crumb: "Pied-à-terre",
   service: "Turnkey Paris pied-à-terre search, interior architecture and furnishing",
@@ -490,6 +495,7 @@ const pied = {
 const about = {
   path: "about/",
   alt: "fr/a-propos/",
+  og: "margaux",
   updated: "2026-12-07",
   crumb: "About",
   title: "English-speaking interior architect in Paris | Stouls Studio",

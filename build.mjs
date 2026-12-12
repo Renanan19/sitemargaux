@@ -118,7 +118,7 @@ const org = {
   "@id": `${siteUrl}/#studio`,
   name: cfg.studio,
   url: `${siteUrl}/`,
-  image: `${siteUrl}/photos/og/hero.jpg`,
+  image: `${siteUrl}/photos/og/x-b25-2.jpg`,
   logo: `${siteUrl}/favicon-192.png`,
   description: "Turnkey interior architecture and design studio in Paris founded by Margaux Stouls. Full-service apartment search, technical drawings, site supervision and bespoke furnishing for US, Canadian and local clients.",
   founder: { "@id": `${siteUrl}/about/#margaux` },
@@ -194,8 +194,8 @@ function render(page) {
   if (page.service) graph.push({ "@type": "Service", name: page.service, provider: { "@id": `${siteUrl}/#studio` }, areaServed: { "@type": "City", name: "Paris" }, url });
   if (page.terms) graph.push({ "@type": "DefinedTermSet", "@id": `${siteUrl}/glossary/#terms`, name: "Paris property glossary", hasDefinedTerm: page.terms.map(([name, description]) => ({ "@type": "DefinedTerm", name, description, inDefinedTermSet: `${siteUrl}/glossary/#terms` })) });
   else if (page.term) graph.push({ "@type": "DefinedTerm", name: page.term[0], description: page.term[1], url, inDefinedTermSet: { "@id": `${siteUrl}/glossary/#terms` } });
-  // Link preview: the page's own cover when it has one (project pages), the arch otherwise.
-  const ogName = [page.og, "hero"].find((n) => n && ogFiles.has(`${n}.jpg`));
+  // Link preview: the page's own cover when it has one, otherwise the Haussmann fireplace living room.
+  const ogName = [page.og, "x-b25-2"].find((n) => n && ogFiles.has(`${n}.jpg`));
   const og = ogName ? `${siteUrl}/photos/og/${ogName}.jpg` : null;
 
   return `<!doctype html>

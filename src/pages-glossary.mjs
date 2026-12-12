@@ -24,6 +24,7 @@ const head = (c, crumbPath, crumbLabel, h1, lede) => `
 
 const pied = {
   path: "glossary/pied-a-terre/",
+  og: "x-b25-2",
   crumb: "Pied-à-terre",
   parent: ["glossary/", "Glossary"],
   updated: "2026-12-07",
@@ -96,6 +97,7 @@ const pied = {
 
 const bonne = {
   path: "glossary/chambre-de-bonne/",
+  og: "x-gra15",
   crumb: "Chambre de bonne",
   parent: ["glossary/", "Glossary"],
   updated: "2026-12-07",
@@ -164,6 +166,7 @@ const bonne = {
 
 const haussmann = {
   path: "glossary/haussmann-apartment/",
+  og: "main-14",
   crumb: "Haussmann apartment",
   parent: ["glossary/", "Glossary"],
   updated: "2026-12-07",
@@ -244,6 +247,7 @@ const haussmann = {
 
 const copro = {
   path: "glossary/copropriete-syndic/",
+  og: "x-sau25",
   crumb: "Copropriété and syndic",
   parent: ["glossary/", "Glossary"],
   updated: "2026-12-07",
@@ -364,6 +368,7 @@ const hub = {
 const cost = {
   path: "paris-apartment-renovation-cost/",
   alt: "fr/prix-renovation-appartement-paris/",
+  og: "x-bag8",
   updated: "2026-12-12",
   crumb: "Renovation cost",
   title: "Paris apartment renovation cost per m² (2026) | Stouls Studio",
@@ -442,6 +447,7 @@ const cost = {
 
 const canada = {
   path: "canadian-buyers-paris/",
+  og: "x-b25-2",
   crumb: "Canadian buyers",
   service: "Paris apartment search and renovation for Canadian buyers",
   title: "Buying an apartment in Paris from Canada | Stouls Studio",

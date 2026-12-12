@@ -15,6 +15,7 @@ const SRC = {
 
 const rental = {
   path: "paris-rental-investment/",
+  og: "x-gra15",
   crumb: "Rental investment",
   service: "Rental investment apartment search and renovation in Paris",
   title: "Paris rental investment: what is allowed | Stouls Studio",
@@ -96,7 +97,8 @@ const rental = {
 
 const guide = {
   path: "guide/buying-renovating-paris-apartment/",
-  updated: "2026-12-07",
+  og: "main-14",
+  updated: "2026-12-12",
   crumb: "Buyer's guide",
   title: "Buyer's guide: buying and renovating in Paris | Stouls Studio",
   description: "The purchase steps, the costs on top of the price, building approvals, energy ratings, rental rules and taxes to ask your adviser about, each with its official source.",
