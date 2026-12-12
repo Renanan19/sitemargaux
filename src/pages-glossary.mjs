@@ -364,17 +364,17 @@ const hub = {
 const cost = {
   path: "paris-apartment-renovation-cost/",
   alt: "fr/prix-renovation-appartement-paris/",
-  updated: "2026-12-07",
+  updated: "2026-12-12",
   crumb: "Renovation cost",
-  title: "Paris apartment renovation cost per m² | Stouls Studio",
-  description: "What Paris firms publish for renovation cost per m², from a refresh to a full premium renovation, why two apartments of the same size differ, and the costs on top of the contractor's quote.",
+  title: "Paris apartment renovation cost per m² (2026) | Stouls Studio",
+  description: "2026 Paris apartment renovation costs per m² and sq ft, from a refresh to a full bespoke renovation, why two apartments of the same size differ, and costs beyond the contractor quote.",
   faq: [
     ["How much does it cost to renovate an apartment in Paris?", "Paris firms publish ranges of about €500 to €900 per m² (€46 to €84 per sq ft) for a refresh, €1,200 to €2,000 per m² (€111 to €186 per sq ft) for a complete renovation and €2,000 to €3,500 per m² (€186 to €325 per sq ft) for a premium one. What the wiring, plumbing and structure need counts for more than the size."],
     ["What is that in square feet?", "One square meter is 10.76 square feet. €1,500 per m² is about €139 per square foot."],
     ["What is not in a contractor's quote?", "Design fees, furniture, kitchen appliances in some quotes, building-approval costs, and a contingency for what is found when walls are opened."],
     ["How long does a renovation take?", "It depends on scope and on building approvals. Work that needs a vote of the copropriété cannot start before the general meeting that approves it."],
   ],
-  body: (c) => `${head(c, false, "Renovation cost", "What does it cost to renovate an apartment in Paris?", "Paris firms publish ranges from about €500 per m² (€46 per sq ft) for a refresh to €3,500 per m² (€325 per sq ft) for a premium renovation. The state of the wiring, plumbing and structure moves the figure more than the floor area does.")}
+  body: (c) => `${head(c, false, "Renovation cost", "Paris apartment renovation cost per m² in 2026", "Paris firms publish ranges from about €500 per m² (€46 per sq ft) for a refresh to €3,500 per m² (€325 per sq ft) for a premium renovation. The state of the wiring, plumbing and structure moves the figure more than the floor area does.")}
 
 <section class="band">
   <div class="band-grid prose">

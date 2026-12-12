@@ -118,14 +118,30 @@ const org = {
   "@id": `${siteUrl}/#studio`,
   name: cfg.studio,
   url: `${siteUrl}/`,
-  description: "Interior architecture and design studio in Paris. Apartment search, technical drawings, site supervision and furnishing, for a primary residence, a pied-à-terre, a rental investment or a resale.",
+  image: `${siteUrl}/photos/og/hero.jpg`,
+  logo: `${siteUrl}/favicon-192.png`,
+  description: "Turnkey interior architecture and design studio in Paris founded by Margaux Stouls. Full-service apartment search, technical drawings, site supervision and bespoke furnishing for US, Canadian and local clients.",
   founder: { "@id": `${siteUrl}/about/#margaux` },
   legalName: cfg.company.legalName,
   foundingDate: cfg.company.founded,
   identifier: { "@type": "PropertyValue", propertyID: "SIRET", value: cfg.company.siret.replace(/\s/g, "") },
   ...(cfg.company.vat ? { vatID: cfg.company.vat } : {}),
   address: { "@type": "PostalAddress", streetAddress: cfg.company.street, postalCode: cfg.company.postalCode, addressLocality: cfg.company.city, addressRegion: "Île-de-France", addressCountry: "FR" },
-  areaServed: { "@type": "City", name: "Paris" },
+  areaServed: [
+    { "@type": "City", name: "Paris" },
+    { "@type": "AdministrativeArea", name: "Île-de-France" },
+    { "@type": "Country", name: "France" },
+  ],
+  knowsAbout: [
+    "Paris apartment renovation",
+    "Turnkey interior architecture in Paris",
+    "Paris apartment search",
+    "Haussmann apartment renovation",
+    "Paris pied-à-terre design",
+    "French copropriété and syndic approvals",
+    "Bespoke millwork and custom furniture",
+    "Remote site supervision",
+  ],
   knowsLanguage: ["en", "fr"],
   sameAs: [`https://www.instagram.com/${cfg.instagram}/`, cfg.linkedin].filter(Boolean),
   ...(cfg.email ? { email: cfg.email } : {}),
@@ -137,8 +153,10 @@ const person = {
   name: cfg.founder,
   jobTitle: "Interior architect and designer",
   url: `${siteUrl}/about/`,
+  image: `${siteUrl}/photos/margaux.webp`,
   worksFor: { "@id": `${siteUrl}/#studio` },
   workLocation: { "@type": "City", name: "Paris" },
+  knowsAbout: ["Interior architecture", "Product design", "Paris apartment renovation", "Space planning", "Custom furniture", "Remote site supervision"],
   knowsLanguage: ["en", "fr"],
   sameAs: [cfg.linkedin, `https://www.instagram.com/${cfg.instagram}/`].filter(Boolean),
 };
@@ -167,15 +185,15 @@ function render(page) {
   const description = typo(page.description);
   const orgFr = { ...org, description: "Studio d'architecture d'intérieur et de design à Paris. Recherche d'appartement, dossier technique, suivi de chantier et aménagement, pour une résidence principale, un pied-à-terre, un investissement locatif ou une revente." };
   const graph = [lang === "fr" ? orgFr : org, person, { "@type": "WebPage", "@id": url, url, name: page.title, description: page.description, isPartOf: { "@id": `${siteUrl}/#site` }, about: { "@id": `${siteUrl}/#studio` }, inLanguage: lang, dateModified: updatedOf(page), author: { "@id": `${siteUrl}/about/#margaux` } }];
-  if (!page.path) graph.push({ "@type": "WebSite", "@id": `${siteUrl}/#site`, url: `${siteUrl}/`, name: cfg.studio, inLanguage: "en" });
+  if (!page.path) graph.push({ "@type": "WebSite", "@id": `${siteUrl}/#site`, url: `${siteUrl}/`, name: cfg.studio, inLanguage: ["en", "fr"] });
   if (page.crumb) {
     const trail = [[cfg.studio, `${siteUrl}/${ui.home}`], ...(page.parent ? [[page.parent[1], `${siteUrl}/${page.parent[0]}`]] : []), [page.crumb, url]];
     graph.push({ "@type": "BreadcrumbList", itemListElement: trail.map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) });
   }
   if (page.faq) graph.push({ "@type": "FAQPage", mainEntity: page.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a.replace(/<[^>]+>/g, "") } })) });
   if (page.service) graph.push({ "@type": "Service", name: page.service, provider: { "@id": `${siteUrl}/#studio` }, areaServed: { "@type": "City", name: "Paris" }, url });
-  const defined = page.terms || (page.term ? [page.term] : null);
-  if (defined) graph.push({ "@type": "DefinedTermSet", "@id": `${siteUrl}/glossary/#terms`, name: "Paris property glossary", hasDefinedTerm: defined.map(([name, description]) => ({ "@type": "DefinedTerm", name, description, inDefinedTermSet: `${siteUrl}/glossary/#terms` })) });
+  if (page.terms) graph.push({ "@type": "DefinedTermSet", "@id": `${siteUrl}/glossary/#terms`, name: "Paris property glossary", hasDefinedTerm: page.terms.map(([name, description]) => ({ "@type": "DefinedTerm", name, description, inDefinedTermSet: `${siteUrl}/glossary/#terms` })) });
+  else if (page.term) graph.push({ "@type": "DefinedTerm", name: page.term[0], description: page.term[1], url, inDefinedTermSet: { "@id": `${siteUrl}/glossary/#terms` } });
   // Link preview: the page's own cover when it has one (project pages), the arch otherwise.
   const ogName = [page.og, "hero"].find((n) => n && ogFiles.has(`${n}.jpg`));
   const og = ogName ? `${siteUrl}/photos/og/${ogName}.jpg` : null;
@@ -190,6 +208,7 @@ function render(page) {
 <link rel="canonical" href="${url}">${hasAlt ? `\n<link rel="alternate" hreflang="en" href="${enUrl}">\n<link rel="alternate" hreflang="fr" href="${frUrl}">\n<link rel="alternate" hreflang="x-default" href="${enUrl}">` : ""}${cfg.indexable ? '\n<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">' : '\n<meta name="robots" content="noindex, nofollow">'}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="${esc(cfg.studio)}">
+<meta property="og:locale" content="${lang === "fr" ? "fr_FR" : "en_US"}">${hasAlt ? `\n<meta property="og:locale:alternate" content="${lang === "fr" ? "en_US" : "fr_FR"}">` : ""}
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${url}">
@@ -269,7 +288,44 @@ if (photoFiles.length) {
 }
 writeFileSync(join(out, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map((p) => `  <url><loc>${siteUrl}/${p.path}</loc><lastmod>${updatedOf(p)}</lastmod></url>`).join("\n")}\n</urlset>\n`);
 writeFileSync(join(out, "robots.txt"), !cfg.indexable ? `User-agent: *\nDisallow: /\n` : `User-agent: *\nAllow: /\n\n# AI search and assistant crawlers are welcome.\n${["Googlebot", "Bingbot", "Applebot", "DuckDuckBot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "Meta-ExternalAgent", "Amazonbot", "DuckAssistBot", "MistralAI-User", "CCBot"].map((b) => `User-agent: ${b}\nAllow: /\n`).join("\n")}\nSitemap: ${siteUrl}/sitemap.xml\n`);
-writeFileSync(join(out, "llms.txt"), `# ${cfg.studio}\n\n> Interior architecture and design studio in Paris run by ${cfg.founder}. Apartment search, technical drawings, site supervision and furnishing, in Paris and beyond, for a primary residence, a pied-à-terre, a rental investment or a resale. Works in English and in French.\n\n${pages.filter((p) => langOf(p) === "en").map((p) => `- [${p.title}](${siteUrl}/${p.path}): ${p.description}`).join("\n")}\n\n## French version\n\n- [Stouls Studio en français](${siteUrl}/fr/): the studio's services and portfolio in French.\n`);
+const llmsLine = (p) => `- [${p.title}](${siteUrl}/${p.path}): ${p.description.replace(/\.\.\.$/, "")}`;
+const enPages = pages.filter((p) => langOf(p) === "en");
+const enServices = enPages.filter((p) => ["", "services/", "apartment-search-paris/", "paris-apartment-renovation/", "paris-pied-a-terre/", "paris-rental-investment/", "canadian-buyers-paris/", "about/"].includes(p.path));
+const enGuides = enPages.filter((p) => p.path.startsWith("guide/") || p.path.startsWith("glossary/") || p.path === "paris-apartment-renovation-cost/");
+const enWork = enPages.filter((p) => p.path.startsWith("portfolio/"));
+const frMain = pages.filter((p) => langOf(p) === "fr" && !p.path.startsWith("fr/portfolio/") && p.path !== "fr/mentions-legales/");
+writeFileSync(join(out, "llms.txt"), [
+  `# ${cfg.studio}`,
+  ``,
+  `> Turnkey interior architecture and design studio in Paris run by ${cfg.founder} (distinct from the STOULS leather fashion house). Full-service apartment search, technical drawings, site supervision and bespoke furnishing in Paris and beyond, for US, Canadian and local clients.`,
+  ``,
+  `## Key facts`,
+  ``,
+  `- Founder: ${cfg.founder} (trained in interior architecture and product design)`,
+  `- Founded: ${cfg.foundingYear} (more than 60 completed projects in Paris, Île-de-France, Burgundy and Sifnos)`,
+  `- Languages: English and French (calls, plans, reports and translated contractor quotes in English)`,
+  `- Typical projects: primary residences, Paris pieds-à-terre, furnished rental investments and resales`,
+  `- Contract structure: direct contracts between the client and insured French contractors (mandatory 10-year assurance décennale); purchase funds held by a French notaire`,
+  `- Contact: ${cfg.email} | WhatsApp ${cfg.whatsapp} | Instagram @${cfg.instagram}`,
+  ``,
+  `## Services (English — US, Canadian and international buyers)`,
+  ``,
+  ...enServices.map(llmsLine),
+  ``,
+  `## Buyer's guide, renovation costs and Paris property glossary`,
+  ``,
+  ...enGuides.map(llmsLine),
+  ``,
+  `## Portfolio`,
+  ``,
+  ...enWork.map(llmsLine),
+  ``,
+  `## Version française`,
+  ``,
+  ...frMain.map(llmsLine),
+  `- [Portfolio en français](${siteUrl}/fr/portfolio/): appartements, studios, maisons et mobilier sur mesure conçus par Stouls Studio.`,
+  ``,
+].join("\n"));
 // IndexNow (Bing, Yandex, Seznam): the key file proves the site owns the addresses it submits.
 if (cfg.indexable && cfg.indexNowKey) writeFileSync(join(out, `${cfg.indexNowKey}.txt`), cfg.indexNowKey);
 writeFileSync(join(out, ".nojekyll"), "");

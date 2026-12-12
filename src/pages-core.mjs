@@ -47,9 +47,9 @@ export const recent = (c, lang) => RECENT.map(([key, slug, en, fr]) => {
 const home = {
   path: "",
   alt: "fr/",
-  updated: "2026-12-07",
+  updated: "2026-12-12",
   title: "Buy and renovate an apartment in Paris | Stouls Studio",
-  description: "Margaux Stouls, interior architect and designer in Paris, finds your apartment, designs it, supervises the renovation and furnishes it while you stay in the US or Canada.",
+  description: "Turnkey Paris apartment search, interior architecture and full-service renovation by Margaux Stouls, for US and Canadian buyers managing their project remotely.",
   faq: [
     ["Do I have to come to Paris?", "Not for the search or the renovation. I visit apartments for you and send video, my opinion of each one and what the renovation would involve. During the renovation I send written reports, photographs and videos, and we meet by video call. Most buyers come once to see the apartment before they commit, and once for the handover."],
     ["Can you work on an apartment I already own?", "Yes. It is one of the studio's two ways of working. If you already have the keys, the project starts with a study of the apartment, then the design and the technical drawings."],
@@ -61,7 +61,7 @@ const home = {
 <section class="hero">
   <div class="hero-copy">
     <h1>The right address, shaped around you.</h1>
-    <p class="lede">I'm Margaux Stouls, an interior architect and designer in Paris. Finding the right apartment, revealing its potential, giving it character: I am with you at every step, until the day you walk in with your suitcases.</p>
+    <p class="lede">I'm Margaux Stouls, an English-speaking interior architect and designer in Paris. From apartment search to turnkey renovation and bespoke furnishing, I manage your project remotely until the day you walk in with your suitcases.</p>
     ${c.buttons()}
   </div>
   <div class="hero-photo">${c.img("hero", "Arch between the kitchen and the sleeping area of a Paris studio designed by Stouls Studio", "", true)}</div>
@@ -145,11 +145,11 @@ const home = {
 const services = {
   path: "services/",
   alt: "fr/prestations/",
-  updated: "2026-12-07",
+  updated: "2026-12-12",
   crumb: "Services",
-  service: "Apartment search, interior design and full renovation in Paris",
-  title: "Services: from apartment search to handover | Stouls Studio",
-  description: "Two ways to work with interior architect and designer Margaux Stouls in Paris: from the apartment search to the keys, or the full renovation of an apartment you already own.",
+  service: "Turnkey apartment search, interior architecture and full-service renovation in Paris",
+  title: "Turnkey Paris renovation & search services | Stouls Studio",
+  description: "Full-service, turnkey interior architecture in Paris by Margaux Stouls: from apartment search to handover, or bespoke renovation and remote site supervision of a home you already own.",
   faq: [
     ["Which of the two should I choose?", "It depends only on whether you have an apartment. If you are still looking, the first one starts with the search. If you own it or have signed for it, the second one starts with a study of the apartment. From the design onward the two are the same."],
     ["Can I take only part of it?", "Yes. Some clients ask for the design and the technical drawings alone, or for a partial renovation of a few rooms. Say what you need and I will tell you what I can take on."],
@@ -335,11 +335,11 @@ export const PLANS = ["x-plan4", "x-plan2", "x-plan3", "x-plan5", "x-plan1"];
 const renovation = {
   path: "paris-apartment-renovation/",
   alt: "fr/renovation-appartement-paris/",
-  updated: "2026-12-07",
+  updated: "2026-12-12",
   crumb: "Renovation",
-  service: "Full apartment renovation in Paris",
-  title: "Paris apartment renovation, managed for you | Stouls Studio",
-  description: "Design, technical drawings, materials, site supervision and furnishing for your Paris apartment, by interior architect and designer Margaux Stouls, from the first plan to the keys.",
+  service: "Full-service turnkey apartment renovation in Paris",
+  title: "Turnkey Paris apartment renovation & design | Stouls Studio",
+  description: "Full-service interior architecture, technical drawings, bespoke millwork, site supervision and furnishing for your Paris apartment, managed remotely in English by Margaux Stouls.",
   faq: [
     ["Do I need the building's permission to renovate?", "For work inside your apartment that touches nothing shared, usually not. For anything affecting structure, shared pipes, the façade or windows, the copropriété (the building's co-ownership) has to agree, and some work also needs a filing with city hall. I check the building's rules before the design is final."],
     ["How do I pay contractors from abroad?", "By wire transfer, directly to each contractor, against invoices I have checked against the work completed. I do not collect or hold contractor payments."],
@@ -392,7 +392,7 @@ const renovation = {
       <li><h3>Technical drawings</h3><p>Renovation plans and elevations, detailed enough for every contractor to price the same thing and build it without guessing.</p></li>
       <li><h3>Materials and furniture</h3><p>Floors, tiles, faucets, lights, fabrics, furniture and objects, selected with you and listed with the drawings.</p></li>
       <li><h3>Building approvals</h3><p>Reading the copropriété rules, preparing the file for the syndic (the building's managing agent) and for the owners' vote where one is needed, and any filing with city hall.</p></li>
-      <li><h3>Site supervision</h3><p>Visits through the renovation, a written report with photographs every week or every two weeks depending on the stage of the work, and punch-list items listed and closed before the last payment.</p></li>
+      <li><h3>Site supervision (maîtrise d'œuvre)</h3><p>Regular visits through the renovation, a written report with photographs every week or every two weeks depending on the stage of the work, contractor insurance checks (mandatory 10-year assurance décennale), and punch-list items closed before the last payment.</p></li>
       <li><h3>Furnishing and handover</h3><p>From the sofa to the corkscrew, if you want it. The apartment is handed over ready to live in or to rent out.</p></li>
     </ul>
   </div>
@@ -429,10 +429,11 @@ const renovation = {
 
 const pied = {
   path: "paris-pied-a-terre/",
+  updated: "2026-12-12",
   crumb: "Pied-à-terre",
-  service: "Paris pied-à-terre search, renovation and furnishing",
-  title: "A pied-à-terre in Paris, found and renovated | Stouls Studio",
-  description: "Your own apartment in Paris, found, renovated and furnished by an interior architect while you are at home. Arrive to a finished place.",
+  service: "Turnkey Paris pied-à-terre search, interior architecture and furnishing",
+  title: "Turnkey Paris pied-à-terre search & design | Stouls Studio",
+  description: "Your own pied-à-terre in Paris, found, redesigned, renovated and furnished turnkey by an English-speaking interior architect while you stay in the US or Canada.",
   faq: [
     ["What is a pied-à-terre?", "A second home in a city, kept for regular short stays, not as a primary residence. The French means \"foot on the ground.\" In Paris it is usually a one- or two-bedroom apartment in a central neighborhood."],
     ["How long can I stay in my apartment each year?", "Owning property gives no right of residence. US and Canadian citizens can stay in the Schengen area for up to 90 days in any 180-day period without a visa. Longer stays need a French long-stay visa."],
@@ -472,8 +473,8 @@ const pied = {
     <h2>Keeping what made you want Paris</h2>
     <div>
       <p>Moldings, chevron oak floors, marble fireplaces, tall windows. They are why you are buying here and they are easy to lose in a renovation done quickly.</p>
-      <p>The studio's work keeps them and builds around them: arched openings, limewashed walls, cane-fronted cabinets, color used on millwork and in small rooms.</p>
-      <p><a href="${c.link("portfolio/")}">See finished apartments in the portfolio</a></p>
+      <p>The studio's work keeps them and builds around them: bespoke millwork, arched openings, limewashed walls, cane-fronted cabinets, and color used on cabinetry and in small rooms — whether in a classic <a href="${c.link("glossary/haussmann-apartment/")}">Haussmann apartment</a> or an older Left Bank building.</p>
+      <p><a href="${c.link("portfolio/")}">See finished apartments in the portfolio</a> or check <a href="${c.link("paris-apartment-renovation-cost/")}">Paris renovation costs per m² (2026)</a>.</p>
     </div>
   </div>
 </section>

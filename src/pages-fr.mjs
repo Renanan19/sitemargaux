@@ -552,9 +552,9 @@ const prixRenovation = {
   lang: "fr",
   path: "fr/prix-renovation-appartement-paris/",
   alt: "paris-apartment-renovation-cost/",
-  updated: "2026-12-07",
+  updated: "2026-12-12",
   crumb: "Prix d'une rénovation",
-  title: "Prix d'une rénovation à Paris au m² | Stouls Studio",
+  title: "Prix d'une rénovation à Paris au m² (2026) | Stouls Studio",
   description: "Fourchettes de prix au m² pour rénover un appartement à Paris, du rafraîchissement à la rénovation complète, facteurs qui font varier le devis et frais annexes.",
   faq: [
     ["Combien coûte la rénovation d'un appartement à Paris ?", "Les acteurs parisiens publient des fourchettes d'environ 500 € à 900 € par m² pour un rafraîchissement, 1 200 € à 2 000 € par m² pour une rénovation complète et 2 000 € à 3 500 € par m² pour une rénovation haut de gamme. L'état de l'électricité, de la plomberie et de la structure pèse plus lourd que la surface."],
@@ -565,7 +565,7 @@ const prixRenovation = {
   body: (c) => `
 <section class="page-head">
   <p class="crumbs"><a href="${c.link(HOME)}">Stouls Studio</a> / Prix d'une rénovation</p>
-  <h1>Combien coûte la rénovation d'un appartement à Paris ?</h1>
+  <h1>Prix d'une rénovation d'appartement à Paris au m² en 2026</h1>
   <p class="lede">Les professionnels parisiens publient des fourchettes allant d'environ 500 € par m² pour un rafraîchissement à 3 500 € par m² pour une rénovation haut de gamme. L'état des réseaux et de la structure fait davantage varier le montant que la surface.</p>
 </section>
 
