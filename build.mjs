@@ -212,7 +212,7 @@ function render(page) {
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${url}">
-${og ? `<meta property="og:image" content="${og}">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta name="twitter:card" content="summary_large_image">` : `<meta name="twitter:card" content="summary">`}
+${og ? `<meta property="og:image" content="${og}">\n<meta property="og:image:secure_url" content="${og}">\n<meta property="og:image:type" content="image/jpeg">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta name="twitter:card" content="summary_large_image">` : `<meta name="twitter:card" content="summary">`}
 <link rel="preload" href="${c.rel}fonts/dm-serif-display-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${c.rel}fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${c.rel}styles.css?v=${cssVersion}">
